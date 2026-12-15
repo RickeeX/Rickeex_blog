@@ -144,6 +144,7 @@ const expectedSitemapPaths = new Set([
   '/blog',
   '/about',
   '/tags',
+  '/tools',
   ...publishedBlogs.map((post) => `/${post.path}`),
   ...new Set(publishedBlogs.flatMap((post) => post.tags.map((tag) => `/tags/${slugify(tag)}`))),
   ...Array.from(
